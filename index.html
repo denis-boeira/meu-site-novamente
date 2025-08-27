@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Site Pessoal</title>
+    <!-- Importa o CSS externo -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- Cabeçalho do site -->
+    <header>
+        <h1>Meu Site</h1>
+    </header>
+
+    <!-- Navegação com âncoras para cada seção -->
+    <nav>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <!-- Seção sobre mim -->
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <div class="caixa">
+        <p>Olá! Meu nome é Denis, tenho 22 anos e sou estudante de Análise e Desenvolvimento de Sistemas</p>
+        <p>Meus hobbies são malhar, assistir animes e jogar videogame.</p>
+        </div>
+    </section>
+
+    <!-- Seção de formação educacional -->
+    <section id="formacao">
+        <h2>Formação</h2>
+        <div class="caixa">
+        <p>Atualmente estou cursando Análise e Desenvolvimento de Sistemas na UNINTER.</p>
+        <p>Idiomas: Português (nativo), Inglês (básico).</p>
+        </div>
+    </section>
+
+    <!-- Seção de portfólio com o link -->
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+    <div class="caixa">
+        <p>Aqui está um dos trabalhos que desenvolvi durante o curso:</p>
+
+        <ul>
+            <a href="https://github.com/denis-boeira/Reposit-rio" target="_blank">Trabalho antigo</a>
+        </ul>
+    </div>
+    </section>
+
+    <!-- Seção de contato com formulário -->
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Preencha o formulário abaixo para entrar em contato:</p>
+
+        <!-- Formulário visual -->
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <input id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required>
+
+            <input type="submit" value="Enviar">
+        </form>
+    </section>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <h3>&copy; 2025 Denis Boeira Nunes da Silva.</h3>
+    </footer>
+
+</body>
+</html>
